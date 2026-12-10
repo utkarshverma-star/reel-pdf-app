@@ -1,0 +1,13 @@
+streamlit
+yt-dlp
+instaloader
+opencv-python
+numpy
+moviepy
+pandas
+groq
+python-dotenv
+sarvamai
+pytesseract
+reportlab
+Pillow
